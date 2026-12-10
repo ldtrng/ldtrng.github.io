@@ -37,7 +37,7 @@
 
   <div class="summary">
     <h2>Summary</h2>
-    <p>Your projects stay on your device and we collect no personal data ourselves. The app shows ads through Google AdMob, which may use your advertising ID and, where required, asks for your consent first. In-app purchases are handled by Google Play, so we never see your payment details.</p>
+    <p>Your projects stay on your device and we collect no personal data ourselves. The app shows ads through Google AdMob, which may use your advertising ID and, where required, asks for your consent first. Google Analytics for Firebase collects anonymous usage statistics. In-app purchases are handled by Google Play, so we never see your payment details.</p>
   </div>
 
   <section class="plate">
@@ -49,7 +49,7 @@
 
   <section class="plate">
     <h2><span class="n">02</span>Data we collect</h2>
-    <div class="well"><strong>We collect no personal data ourselves.</strong> Your projects stay on your device. The only outside services in the app are Google AdMob for ads and Google Play Billing for purchases, described below.</div>
+    <div class="well"><strong>We collect no personal data ourselves.</strong> Your projects stay on your device. The only outside services in the app are Google AdMob for ads, Google Analytics for Firebase for anonymous usage statistics, and Google Play Billing for purchases, described below.</div>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Type</th><th>Status</th></tr></thead>
@@ -58,8 +58,8 @@
           <tr><td>Location, contacts, camera, microphone</td><td class="no">Not accessed</td></tr>
           <tr><td>Your projects, mods, maps, sprites</td><td class="no">Stay on your device, never uploaded</td></tr>
           <tr><td>Advertising</td><td class="no">Google AdMob (section 04)</td></tr>
-          <tr><td>Purchases</td><td class="no">Google Play Billing (section 05)</td></tr>
-          <tr><td>Our own analytics and crash reports</td><td class="no">None</td></tr>
+          <tr><td>Purchases</td><td class="no">Google Play Billing (section 06)</td></tr>
+          <tr><td>Usage statistics</td><td class="no">Google Analytics for Firebase (section 05)</td></tr>
         </tbody>
       </table>
     </div>
@@ -72,7 +72,7 @@
       <li>Mod projects, editor drafts and workshop data.</li>
       <li>Temporary copies of files you open or share into the app, used to read and check them.</li>
       <li>Temporary files for backup, restore and export.</li>
-      <li>Small preferences, such as where you last picked content and your ad consent choice.</li>
+      <li>Small preferences, such as where you last picked content and your ad and analytics consent choice.</li>
     </ul>
     <p>This data sits in the app's private storage area. Other apps cannot read it without your permission, and we have no access to it.</p>
   </section>
@@ -92,56 +92,68 @@
   </section>
 
   <section class="plate">
-    <h2><span class="n">05</span>In-app purchases</h2>
+    <h2><span class="n">05</span>Usage analytics (Google Analytics for Firebase)</h2>
+    <p>The app uses Google Analytics for Firebase to understand, in aggregate, which features are used and how the app performs. It may collect:</p>
+    <ul class="hex">
+      <li>An app instance ID and, where your consent allows, the Android advertising ID.</li>
+      <li>Device information, such as model, OS version and language, and approximate country-level location.</li>
+      <li>App interactions, such as sessions, first open, screens viewed and feature events (for example "project exported").</li>
+    </ul>
+    <p>The app does not send your projects, mods, maps, sprites or any text you type to Analytics. Where consent is required, the choice you make through the app's privacy option also applies to analytics storage.</p>
+    <p>Firebase's use of data is described at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+  </section>
+
+  <section class="plate">
+    <h2><span class="n">06</span>In-app purchases</h2>
     <p>The app offers purchases that you can make inside it. Payments are handled entirely by Google Play through Google Play Billing. We never see or store your card number, payment method or billing details.</p>
     <p>Google tells the app which purchases your Google Play account owns, so the app can unlock what you bought and let you restore it on another device with the same account. Google's handling of your payment data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">06</span>Files you open and share</h2>
+    <h2><span class="n">07</span>Files you open and share</h2>
     <p>The app reads a file only when you choose it with the system file picker, or when you open or share a ZIP, JAR, map or schematic file into the app.</p>
     <p>When you export or send a mod, map or schematic, the app uses Android's share sheet (through a <code>FileProvider</code>) to hand the file to the app you pick, such as Mindustry, a file manager or a messaging app. Where the file goes next is your decision and falls under that app's policy.</p>
     <p>The app declares a package query for <code>io.anuke.mindustry</code> only to detect whether Mindustry is installed.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">07</span>Outbound links</h2>
+    <h2><span class="n">08</span>Outbound links</h2>
     <p>Some buttons open web pages in your browser, such as the mod reference page on GitHub or the <code>mindustry-tool.com</code> map library. The app itself does not download anything from these sites. Once you visit one, that site's own policy applies. Tapping an ad can also open an advertiser's page or store listing.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">08</span>Permissions</h2>
+    <h2><span class="n">09</span>Permissions</h2>
     <ul class="hex">
-      <li><strong>Internet and network state:</strong> to load ads and to talk to Google Play for purchases.</li>
-      <li><strong>Advertising ID:</strong> used by Google AdMob as described above. You can reset it or opt out in Android settings.</li>
+      <li><strong>Internet and network state:</strong> to load ads, send anonymous usage statistics and talk to Google Play for purchases.</li>
+      <li><strong>Advertising ID:</strong> used by Google AdMob and Google Analytics for Firebase as described above. You can reset it or opt out in Android settings.</li>
       <li><strong>Billing:</strong> to make and restore in-app purchases through Google Play.</li>
     </ul>
     <p>The app does not ask for access to your location, contacts, camera, microphone or photos.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">09</span>Data sharing and sale</h2>
-    <p>We do not sell your personal information. Apart from the processing by Google AdMob and Google Play described above, no data is shared with third parties.</p>
+    <h2><span class="n">10</span>Data sharing and sale</h2>
+    <p>We do not sell your personal information. Apart from the processing by Google AdMob, Google Analytics for Firebase and Google Play described above, no data is shared with third parties.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">10</span>Retention and deleting your data</h2>
+    <h2><span class="n">11</span>Retention and deleting your data</h2>
     <p>You control the data on your device. Delete projects inside the app, or go to <em>Android Settings › Apps › Mindustry Mod Maker › Storage</em> to clear data and cache. Uninstalling the app removes all internal data. Backups you exported elsewhere are yours to manage.</p>
-    <p>Data processed by Google for ads or payments is kept under Google's own policies. You can manage it in your <a href="https://myaccount.google.com/">Google Account</a>. Purchases stay on your Google Play account after you uninstall the app.</p>
+    <p>Data processed by Google for ads or payments is kept under Google's own policies. Analytics data is kept for 14 months and then deleted automatically. You can manage it in your <a href="https://myaccount.google.com/">Google Account</a>. Purchases stay on your Google Play account after you uninstall the app.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">11</span>Children</h2>
+    <h2><span class="n">12</span>Children</h2>
     <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">12</span>Changes to this policy</h2>
+    <h2><span class="n">13</span>Changes to this policy</h2>
     <p>If a later version changes how data is handled, we will update this page, change the "Last updated" date and describe the change before it ships.</p>
   </section>
 
   <section class="plate">
-    <h2><span class="n">13</span>Contact</h2>
+    <h2><span class="n">14</span>Contact</h2>
     <p>Privacy questions: <a href="mailto:ldtrong258@gmail.com">ldtrong258@gmail.com</a></p>
   </section>
 
